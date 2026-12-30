@@ -1,0 +1,27 @@
+{
+  "name": "n8n-triage-test",
+  "version": "1.0.0",
+  "description": "Test repository for trying out n8n workflows",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev",
+    "login": "wrangler login",
+    "deploy": "wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elemar/n8n-triage-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "CC0-1.0",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elemar/n8n-triage-test/issues"
+  },
+  "homepage": "https://github.com/elemar/n8n-triage-test#readme",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
