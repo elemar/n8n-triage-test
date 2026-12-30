@@ -4,9 +4,22 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>n8n-triage-test</title>
+    <script>
+    var showMore = () => {
+      more = document.getElementById("more")
+      if (more) {
+        more.innerHTML = "<p>More stuff</p>"
+        console.log("More shown.")
+      }
+      else {
+        console.error("No element with id 'more'.")
+      }
+    }</script>
   </head>
   <body>
     <h1>n8n-triage-test</h1>
     <p>Test repository for trying out n8n workflows.</p>
+    <button onclick="showMore()">Show More</button>
+    <div id="mor"></div>
   </body>
 </html>
